@@ -1,0 +1,313 @@
+/* ========================= GLOBAL STYLING ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+body {
+    color: #ededed;
+    /* Agar smooth scroll bekerja */
+    scroll-behavior: smooth; 
+}
+/* ========================= HEADER & NAVBAR ========================= */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 10%;
+    /* Background semi-transparan (Card Look) */
+    background: rgba(8, 27, 41, 0.8); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+    /* Efek BLUR (CARD DESIGN) */
+    backdrop-filter: blur(10px); 
+    border-bottom: 1px solid rgba(14, 239, 255, 0.1); 
+}
+.logo {
+    position: relative;
+    font-size: 25px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+.navbar a {
+    display: inline-block;
+    font-size: 25px;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+    color: white;
+}
+.navbar a:hover,
+.navbar a.active { /* Tambahan active class */
+    color: #0ef;
+}
+/* ========================= HOME SECTION ========================= */
+.home {
+    position: relative;
+    width: 100%;
+    justify-content: space-between;
+    height: 100vh;
+    /* Ganti URL ini dengan path gambar background kamu jika perlu */
+    background: url(https://4kwallpapers.com/images/wallpapers/dark-purple-3840x2160-17330.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 70px 10% 0;
+}
+.home-content {
+    max-width: 600px;
+}
+.home-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+}
+.home-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+    margin: -3px 0;
+}
+.home-content p {
+    font-size: 20px;
+}
+.social-media a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: 2px solid #0ef;
+    border-radius: 50%;
+    font-size: 20px; /* Diubah dari 2opx */
+    color: #0ef;
+    text-decoration: none;
+    margin: 3rem 1.5rem 3rem 0;
+    transition: .5s ease;
+}
+.social-media a:hover {
+    background: #0ef;
+    /* Karena --second-bg-color tidak didefinisikan, kita pakai warna gelap */
+    color: #081b29; 
+    box-shadow: 0 0 20px #0ef;
+}
+.btn-box {
+    display: inline-block;
+    padding: 12px 28px;
+    background: #0ef;
+    border-radius: 40px;
+    font-size: 16px;
+    color: #081b29;
+    letter-spacing: .1rem;
+    font-weight: 600;
+    box-shadow: 0 0 20px #0ef;
+    transition: .5s ease;
+    text-decoration: none; /* Tambahan agar berfungsi sebagai link */
+}
+.btn-box:hover {
+    box-shadow: 0 0 5px cyan,
+    0 0 25px cyan, 0 0 50px cyan,
+    0 0 100px cyan, 0 0 200px cyan;
+}
+
+/* ========================= ABOUT SECTION (No Image/Circle) ========================= */
+.heading {
+    font-size: 50px;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+.heading span {
+    color: #0ef;
+}
+.about {
+    /* Layout terpusat, tanpa flex item untuk gambar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 10%;
+    min-height: 100vh;
+    background: #081b29;
+    text-align: center; 
+}
+.about-content-centered {
+    max-width: 800px;
+}
+.about-content-centered h2 {
+    text-align: center;
+    line-height: 1.2;
+}
+.about-content-centered h3 {
+    font-size: 26px;
+    margin-bottom: 1rem;
+}
+.about-content-centered p {
+    font-size: 16px;
+    margin: 2rem 0 3rem;
+}
+
+/* ========================= SKILLS SECTION (Card Style) ========================= */
+.skills {
+    padding: 100px 10%;
+    min-height: 100vh;
+    background: #112e42;
+    text-align: center;
+}
+.skills .heading {
+    margin-bottom: 4rem;
+}
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+}
+.skill-card {
+    background: #081b29; 
+    border: 2px solid #0ef;
+    border-radius: 1rem;
+    padding: 30px;
+    width: 300px; 
+    box-shadow: 0 0 10px rgba(14, 239, 255, 0.3);
+    transition: 0.5s;
+    text-align: center;
+}
+.skill-card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 0 25px #0ef; 
+}
+.skill-card i {
+    font-size: 3rem;
+    color: #0ef;
+    margin-bottom: 0.5rem;
+}
+.skill-card h3 {
+    font-size: 24px;
+    margin-bottom: 0.8rem;
+}
+.skill-card p {
+    font-size: 16px;
+    color: #ccc;
+}
+
+/* ========================= PROJECTS SECTION (Custom Style) ========================= */
+
+/* General Section & Container */
+.section {
+    padding: 100px 10%;
+    min-height: 100vh;
+    background: #081b29; /* Background gelap */
+    color: #ededed;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Section Header Styling */
+.section__head {
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.section__head h2 {
+    font-size: 50px;
+    line-height: 1.2;
+    color: #ededed;
+}
+
+.section__head .muted {
+    font-size: 18px;
+    color: #ccc;
+    margin-top: 0.5rem;
+}
+
+/* Projects Grid Layout */
+.cards.three {
+    display: grid;
+    /* Membuat grid responsif dengan minimal 300px per kolom, maksimal 4 kolom */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    justify-content: center;
+}
+
+/* Individual Project Card Styling */
+.project {
+    background: #112e42; /* Warna latar belakang kartu sedikit lebih terang */
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left; /* Konten di dalam kartu rata kiri */
+    border: 1px solid rgba(14, 239, 255, 0.1); /* Border subtle */
+}
+
+.project:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(14, 239, 255, 0.2);
+}
+
+.project__img {
+    width: 100%;
+    height: 200px; /* Tinggi gambar yang konsisten */
+    object-fit: cover; /* Memastikan gambar terisi penuh tanpa distorsi */
+    display: block;
+}
+
+.project__body {
+    padding: 20px;
+}
+
+.project__body h3 {
+    font-size: 24px;
+    color: #0ef; /* Judul Project dengan warna neon */
+    margin-bottom: 0.5rem;
+}
+
+.project__body p {
+    font-size: 16px;
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+/* Tags Styling */
+.tags {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    display: inline-block;
+    padding: 5px 10px;
+    background: rgba(14, 239, 255, 0.1); /* Background tag transparan */
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #0ef;
+    border: 1px solid #0ef;
+}
+
+/* Media Queries untuk Responsif */
+@media (max-width: 768px) {
+    .section {
+        padding: 60px 5%;
+    }
+    
+    .cards.three {
+        /* Di layar kecil, tampilkan 1 kolom penuh */
+        grid-template-columns: 1fr; 
+    }
+
+    .section__head h2 {
+        font-size: 40px;
+    }
+}
